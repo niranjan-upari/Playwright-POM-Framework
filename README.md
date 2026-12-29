@@ -123,3 +123,10 @@ npx playwright show-report
 QA Automation Engineer | Playwright | JavaScript | API Testing | SQL
 
 GitHub: https://github.com/niranjan-upari
+
+## Test Execution Report
+
+The automation suite was executed successfully
+using Playwright with Chromium.
+
+![Playwright Test Report](docs/images/test-report.png)
